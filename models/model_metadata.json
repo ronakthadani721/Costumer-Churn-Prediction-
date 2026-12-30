@@ -1,0 +1,196 @@
+{
+  "version": "1.0.0",
+  "model_name": "LogisticRegression",
+  "training_date_utc": "2026-12-30T07:43:26+00:00",
+  "random_state": 42,
+  "data_source": "Telco-Customer-Churn.csv",
+  "target": "Churn",
+  "positive_label": "Yes",
+  "rows_after_cleaning": 7043,
+  "split": {
+    "train": 4225,
+    "validation": 1409,
+    "test": 1409,
+    "test_size": 0.2,
+    "val_size": 0.2
+  },
+  "input_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "encoded_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "avg_monthly_spend",
+    "n_services",
+    "is_month_to_month",
+    "is_long_contract",
+    "is_autopay",
+    "has_internet",
+    "gender_Female",
+    "gender_Male",
+    "Partner_No",
+    "Partner_Yes",
+    "Dependents_No",
+    "Dependents_Yes",
+    "PhoneService_No",
+    "PhoneService_Yes",
+    "MultipleLines_No",
+    "MultipleLines_No phone service",
+    "MultipleLines_Yes",
+    "InternetService_DSL",
+    "InternetService_Fiber optic",
+    "InternetService_No",
+    "OnlineSecurity_No",
+    "OnlineSecurity_No internet service",
+    "OnlineSecurity_Yes",
+    "OnlineBackup_No",
+    "OnlineBackup_No internet service",
+    "OnlineBackup_Yes",
+    "DeviceProtection_No",
+    "DeviceProtection_No internet service",
+    "DeviceProtection_Yes",
+    "TechSupport_No",
+    "TechSupport_No internet service",
+    "TechSupport_Yes",
+    "StreamingTV_No",
+    "StreamingTV_No internet service",
+    "StreamingTV_Yes",
+    "StreamingMovies_No",
+    "StreamingMovies_No internet service",
+    "StreamingMovies_Yes",
+    "Contract_Month-to-month",
+    "Contract_One year",
+    "Contract_Two year",
+    "PaperlessBilling_No",
+    "PaperlessBilling_Yes",
+    "PaymentMethod_Bank transfer (automatic)",
+    "PaymentMethod_Credit card (automatic)",
+    "PaymentMethod_Electronic check",
+    "PaymentMethod_Mailed check",
+    "tenure_group_0-1 yr",
+    "tenure_group_1-2 yr",
+    "tenure_group_2-4 yr",
+    "tenure_group_4-6 yr"
+  ],
+  "threshold": 0.08,
+  "threshold_basis": "maximises total expected net value on validation",
+  "business_assumptions": {
+    "save_rate": 0.3,
+    "lifetime_months": 12,
+    "offer_cost": 20.0
+  },
+  "calibration": "sigmoid, fitted on validation split",
+  "test_metrics": {
+    "threshold": 0.08,
+    "accuracy": 0.5755855216465579,
+    "precision": 0.38160676532769555,
+    "recall": 0.9652406417112299,
+    "f1": 0.546969696969697,
+    "roc_auc": 0.8433129246428479,
+    "pr_auc": 0.6396776562349966,
+    "brier": 0.1371683687775179,
+    "confusion_matrix": {
+      "tn": 450,
+      "fp": 585,
+      "fn": 13,
+      "tp": 361
+    },
+    "net_value_test": 78816.05785310653,
+    "baseline_majority_accuracy": 0.7345635202271115
+  },
+  "model_comparison_validation": [
+    {
+      "model": "LogisticRegression",
+      "pr_auc_val": 0.6494941432242889,
+      "roc_auc_val": 0.8374757808261644
+    },
+    {
+      "model": "XGBoost",
+      "pr_auc_val": 0.6486189620899757,
+      "roc_auc_val": 0.8396561523159988
+    },
+    {
+      "model": "RandomForest",
+      "pr_auc_val": 0.6439301696570262,
+      "roc_auc_val": 0.8384419644010437
+    },
+    {
+      "model": "DecisionTree",
+      "pr_auc_val": 0.606325500967098,
+      "roc_auc_val": 0.8182670696737193
+    }
+  ],
+  "tuning": {
+    "LogisticRegression": {
+      "default_cv_pr_auc_mean": 0.6699641246982955,
+      "tuned_cv_pr_auc_mean": 0.6714629448453445,
+      "gain_over_default": 0.0014988201470490514,
+      "best_params": {
+        "penalty": "l2",
+        "C": 2.8072162039411785
+      }
+    },
+    "DecisionTree": {
+      "default_cv_pr_auc_mean": 0.38767973441047987,
+      "tuned_cv_pr_auc_mean": 0.6219124070012817,
+      "gain_over_default": 0.23423267259080183,
+      "best_params": {
+        "min_samples_leaf": 40,
+        "max_depth": 10,
+        "criterion": "entropy"
+      }
+    },
+    "RandomForest": {
+      "default_cv_pr_auc_mean": 0.6259012211856458,
+      "tuned_cv_pr_auc_mean": 0.6723101916094926,
+      "gain_over_default": 0.04640897042384673,
+      "best_params": {
+        "n_estimators": 600,
+        "min_samples_leaf": 20,
+        "max_features": "sqrt",
+        "max_depth": null
+      }
+    },
+    "XGBoost": {
+      "default_cv_pr_auc_mean": 0.6211350808276671,
+      "tuned_cv_pr_auc_mean": 0.6750432816274696,
+      "gain_over_default": 0.05390820079980252,
+      "best_params": {
+        "subsample": 0.85,
+        "reg_lambda": 1.0,
+        "n_estimators": 700,
+        "min_child_weight": 1,
+        "max_depth": 3,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.6
+      }
+    }
+  },
+  "reload_check_identical": true,
+  "cleaning_log": [
+    "Replaced 11 blank strings with NaN (blank text is missing, not a category).",
+    "Converted TotalCharges to numeric. 0 unparseable values became NaN.",
+    "Dropped identifier column(s): customerID.",
+    "Target 'Churn' mapped to 1 where value == 'Yes', else 0."
+  ]
+}

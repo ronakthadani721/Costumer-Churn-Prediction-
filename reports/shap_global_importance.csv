@@ -1,0 +1,56 @@
+feature,mean_abs_shap
+tenure,1.1186446789151978
+MonthlyCharges,0.8479560827801861
+InternetService_Fiber optic,0.3713130526270065
+InternetService_DSL,0.3370539052794642
+has_internet,0.29966969502133095
+is_long_contract,0.26959927799479516
+is_month_to_month,0.26959927799479516
+TotalCharges,0.22142192208574654
+n_services,0.2189968030330705
+tenure_group_4-6 yr,0.20910410599490256
+Contract_Two year,0.18695388897869686
+avg_monthly_spend,0.1806141231545145
+Contract_One year,0.10958705952962042
+tenure_group_1-2 yr,0.10896274160079199
+PaperlessBilling_No,0.10740054026733377
+MultipleLines_No,0.10422898174063491
+StreamingTV_Yes,0.10198076797205873
+StreamingTV_No,0.09861088059309182
+OnlineSecurity_No,0.09747796672851006
+StreamingMovies_Yes,0.08818257843959042
+is_autopay,0.08703653538318964
+StreamingMovies_No,0.08386294293568011
+TechSupport_No,0.0834976331223707
+Dependents_Yes,0.07490374713237798
+tenure_group_0-1 yr,0.07479438881629183
+OnlineSecurity_Yes,0.06392945067757524
+PaymentMethod_Mailed check,0.06281647956537618
+OnlineSecurity_No internet service,0.0621064383773
+StreamingMovies_No internet service,0.0621064383773
+InternetService_No,0.0621064383773
+OnlineBackup_No internet service,0.0621064383773
+DeviceProtection_No internet service,0.0621064383773
+StreamingTV_No internet service,0.0621064383773
+TechSupport_No internet service,0.0621064383773
+PaymentMethod_Electronic check,0.054629904399948234
+SeniorCitizen,0.05208213726497805
+gender_Male,0.051783013482945325
+MultipleLines_Yes,0.04954166148713634
+TechSupport_Yes,0.048423795527873424
+OnlineBackup_No,0.04228657123585899
+Partner_Yes,0.04172558249253899
+Partner_No,0.0340830544058905
+tenure_group_2-4 yr,0.0335110827312651
+PaperlessBilling_Yes,0.03347185990390499
+OnlineBackup_Yes,0.025965116656426524
+Contract_Month-to-month,0.025836506563771504
+PaymentMethod_Bank transfer (automatic),0.025229607159158035
+gender_Female,0.024465093774320094
+PhoneService_Yes,0.015255063688458916
+PaymentMethod_Credit card (automatic),0.011053324858971696
+Dependents_No,0.010591532745880892
+DeviceProtection_No,0.010034570295448833
+PhoneService_No,0.006581119765979964
+MultipleLines_No phone service,0.006581119765979964
+DeviceProtection_Yes,0.0016039805101969965

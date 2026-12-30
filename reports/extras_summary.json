@@ -1,0 +1,21 @@
+{
+  "segmentation": {
+    "k": 4,
+    "silhouette": 0.47170877464892785,
+    "segments": {
+      "2": "price-sensitive month-to-month",
+      "0": "premium month-to-month",
+      "1": "high-value loyal",
+      "3": "established, lower spend"
+    },
+    "sizes": {
+      "premium month-to-month": 2676,
+      "high-value loyal": 2079,
+      "price-sensitive month-to-month": 1199,
+      "established, lower spend": 1089
+    }
+  },
+  "revenue_at_risk_monthly": 140393.66932413937,
+  "total_monthly_revenue": 456116.6,
+  "shap_method": "LinearExplainer"
+}

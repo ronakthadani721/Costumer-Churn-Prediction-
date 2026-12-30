@@ -1,0 +1,16 @@
+{
+  "customer_index": 511,
+  "probability": 0.8516344262708461,
+  "drivers": {
+    "increase_churn": [
+      "A tenure of 1 months raises the churn risk.",
+      "InternetService of 'Fiber optic' raises the churn risk.",
+      "InternetService of 'DSL' raises the churn risk."
+    ],
+    "decrease_churn": [
+      "A monthly charge of $95.10 lowers the churn risk.",
+      "Total charges of $95.10 lowers the churn risk.",
+      "Tenure group of '4-6 yr' lowers the churn risk."
+    ]
+  }
+}
